@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="The Litany Against Foul Trouble: I must not foul. Foul trouble is the game-killer. Where the foul has gone there will be nothing. Only the W will remain.">
+  <defs>
+    <pattern id="parquet" width="40" height="40" patternUnits="userSpaceOnUse">
+      <rect width="40" height="40" fill="#0b2e1a"/>
+      <path d="M0 0 H20 V20 H0 Z M20 20 H40 V40 H20 Z" fill="#0e3720"/>
+      <path d="M0 20 H40 M20 0 V40" stroke="#06200f" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="vignette" cx="0.5" cy="0.45" r="0.75">
+      <stop offset="0.45" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0.65"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="600" height="400" fill="url(#parquet)"/>
+  <rect width="600" height="400" fill="url(#vignette)"/>
+  <rect x="14" y="14" width="572" height="372" fill="none" stroke="#BA9653" stroke-width="3"/>
+  <rect x="22" y="22" width="556" height="356" fill="none" stroke="#BA9653" stroke-width="1" opacity="0.7"/>
+
+  <!-- jazz notes -->
+  <g fill="#BA9653" font-family="'Segoe UI Symbol', 'Apple Symbols', 'DejaVu Sans', serif" font-size="30">
+    <text x="46" y="70">&#9835;</text>
+    <text x="520" y="70">&#9834;</text>
+    <text x="46" y="364">&#9834;</text>
+    <text x="520" y="364">&#9835;</text>
+  </g>
+
+  <!-- title -->
+  <text x="300" y="66" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="700" fill="#BA9653" letter-spacing="3">THE LITANY AGAINST</text>
+  <text x="300" y="98" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="700" fill="#BA9653" letter-spacing="3">FOUL TROUBLE</text>
+  <path d="M170 112 H430" stroke="#BA9653" stroke-width="1.5"/>
+
+  <!-- litany -->
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="15.5" font-style="italic" fill="#f1e7cf" text-anchor="middle">
+    <text x="300" y="138">I must not foul.</text>
+    <text x="300" y="166">Foul trouble is the game-killer.</text>
+    <text x="300" y="194">Foul trouble is the little-death that brings total benching.</text>
+    <text x="300" y="222">I will face my foul trouble.</text>
+    <text x="300" y="250">I will permit it to pass over me and through me.</text>
+    <text x="300" y="278">And when it has gone past, I will turn the inner eye to see its path.</text>
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" font-style="italic" fill="#ffffff" text-anchor="middle">
+    <text x="300" y="316">Where the foul has gone there will be nothing.</text>
+    <text x="300" y="340">Only the W will remain.</text>
+  </g>
+
+  <text x="300" y="368" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" letter-spacing="1.5" fill="#BA9653">&#8212; BENE GESSERIT SHOOTAROUND, JAZZ LOUNGE EDITION &#8212;</text>
+</svg>

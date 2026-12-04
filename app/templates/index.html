@@ -1,17 +1,23 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
-    <title>Meme Viewer</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Arrakis Garden Meme Viewer</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}" />
   </head>
   <body>
-    <div>
-      <img src="{{ url_for('static', filename='logo.png') }}" alt="Memes R Us logo" id="logo" />
-    </div>
+    <header>
+      <div id="logo-plaque">
+        <img src="{{ url_for('static', filename='logo.png') }}" alt="Memes R Us logo" id="logo" />
+      </div>
+      <p id="eyebrow">Arrakis Garden &middot; Late Set</p>
+    </header>
 
-    <div id="content">
+    <main id="content">
       <h1>{{ message }}</h1>
-      <img src="{{ meme_url }}" alt="Our random gif" />
-    </div>
+      <img src="{{ meme_url }}" alt="{{ meme_alt }}" id="meme" />
+      <p><a id="again" href="{{ url_for('index') }}">Run it back &#8635;</a></p>
+    </main>
   </body>
 </html>
