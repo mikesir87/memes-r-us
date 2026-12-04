@@ -1,20 +1,113 @@
-@import url('https://fonts.googleapis.com/css2?family=Open+Sans&display=swap');
-   
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Open+Sans&display=swap');
+
+/*
+  Theme: Dune x Boston Celtics x jazz
+    - Celtics green + parquet gold
+    - Arrakis spice orange and sand
+    - the "blue-within-blue" eyes of the Fremen for glowing accents
+    - a smoky late-night jazz club for the mood
+*/
+:root {
+  --celtic-green: #007a33;
+  --bright-green: #2fd36b;
+  --parquet-gold: #ba9653;
+  --spice: #e2793a;
+  --ibad-blue: #3b6cff;
+  --sand: #eadcb0;
+  --night: #07120c;
+}
+
 body {
-  background-color: #f3f3f3;
+  margin: 0;
+  min-height: 100vh;
+  padding: 1.5em 1em 3em;
+  box-sizing: border-box;
+  color: var(--sand);
   font-family: 'Open Sans', sans-serif;
   text-align: center;
+  background:
+    radial-gradient(ellipse at 50% -10%, rgba(226, 121, 58, 0.35), transparent 55%),
+    radial-gradient(ellipse at 50% 110%, rgba(0, 122, 51, 0.45), transparent 60%),
+    linear-gradient(180deg, #0b1d14 0%, var(--night) 100%);
+  background-attachment: fixed;
+}
+
+#logo-plaque {
+  display: inline-block;
+  padding: 0.3em 0.9em;
+  background-color: var(--sand);
+  border: 3px solid var(--parquet-gold);
+  border-radius: 8px;
+  box-shadow: 0 0 1.2em rgba(186, 150, 83, 0.5);
 }
 
 #logo {
+  display: block;
   height: 50px;
+}
+
+#eyebrow {
+  margin: 0.8em 0 0;
+  font-family: 'Cinzel', Georgia, serif;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  font-size: 0.8em;
+  color: var(--parquet-gold);
 }
 
 #content {
   display: inline-block;
-  border: 1px solid #ddd;
-  box-shadow: 0 0 1em #ccc;
-  padding: 1em;
-  margin-top: 2em;
-	background-color: #f3f3f3;
+  box-sizing: border-box;
+  max-width: min(100%, 680px);
+  margin-top: 1.5em;
+  padding: 1.5em;
+  background-color: rgba(7, 18, 12, 0.8);
+  border: 2px solid var(--celtic-green);
+  border-radius: 6px;
+  /* green glow with a hint of blue-within-blue */
+  box-shadow:
+    0 0 0 4px rgba(186, 150, 83, 0.35),
+    0 0 1.5em rgba(47, 211, 107, 0.45),
+    0 0 4em rgba(59, 108, 255, 0.25);
+}
+
+h1 {
+  margin: 0 0 0.8em;
+  font-family: 'Cinzel', Georgia, serif;
+  font-weight: 800;
+  font-size: 1.5em;
+  line-height: 1.35;
+  color: var(--parquet-gold);
+  text-shadow: 0 0 0.6em rgba(226, 121, 58, 0.6);
+}
+
+#meme {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border: 3px solid var(--parquet-gold);
+  border-radius: 4px;
+}
+
+#again {
+  display: inline-block;
+  margin-top: 0.5em;
+  padding: 0.6em 1.4em;
+  color: #fff;
+  background-color: var(--celtic-green);
+  border: 2px solid var(--bright-green);
+  border-radius: 999px;
+  font-family: 'Cinzel', Georgia, serif;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-decoration: none;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+#again:hover,
+#again:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 0 1em var(--spice);
+  outline: none;
 }

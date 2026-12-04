@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Album cover parody: Kind of Green by the Miles Atreides Quintet, featuring Larry Bird Parker. A trumpet sits under a basketball moon above green dunes.">
+  <defs>
+    <linearGradient id="cover" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#005f28"/>
+      <stop offset="1" stop-color="#007A33"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="400" fill="#0c0f0d"/>
+
+  <!-- album cover -->
+  <rect x="30" y="40" width="320" height="320" fill="url(#cover)"/>
+  <rect x="30" y="40" width="320" height="320" fill="none" stroke="#BA9653" stroke-width="3"/>
+
+  <!-- basketball moon -->
+  <circle cx="240" cy="125" r="52" fill="#e8742a" stroke="#1a0c04" stroke-width="3"/>
+  <g fill="none" stroke="#1a0c04" stroke-width="3">
+    <path d="M240 73 V177"/><path d="M188 125 H292"/>
+    <path d="M206 91 Q240 125 206 159"/><path d="M274 91 Q240 125 274 159"/>
+  </g>
+
+  <!-- dunes -->
+  <path d="M30 290 Q110 235 190 280 T350 262 V360 H30 Z" fill="#04431c"/>
+  <path d="M30 325 Q130 285 230 322 T350 312 V360 H30 Z" fill="#022a11"/>
+
+  <!-- trumpet -->
+  <g fill="#BA9653" stroke="#BA9653">
+    <circle cx="62" cy="262" r="5"/>
+    <path d="M67 262 H236" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M236 250 L300 226 V298 L236 274 Z" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M100 262 V240 M126 262 V240 M152 262 V240" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M94 240 H106 M120 240 H132 M146 240 H158" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M90 270 Q90 296 130 296 H196 Q226 296 226 274" stroke-width="5" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- cover text -->
+  <text x="46" y="68" font-family="Georgia, 'Times New Roman', serif" font-size="13" letter-spacing="3" fill="#f1e7cf">MILES ATREIDES</text>
+
+  <!-- liner notes -->
+  <g font-family="Georgia, 'Times New Roman', serif">
+    <text x="380" y="92" font-size="38" font-weight="700" fill="#BA9653">KIND OF</text>
+    <text x="380" y="132" font-size="38" font-weight="700" fill="#2fd36b">GREEN</text>
+    <text x="380" y="162" font-size="15" font-style="italic" fill="#f1e7cf">The Miles Atreides Quintet</text>
+    <text x="380" y="182" font-size="12" fill="#a99f86">feat. Larry &#8220;Bird&#8221; Parker</text>
+    <path d="M380 198 H570" stroke="#BA9653" stroke-width="1"/>
+    <g font-size="13.5" fill="#f1e7cf">
+      <text x="380" y="224">1. So What (Is the Spice?)</text>
+      <text x="380" y="248">2. Freddie Fremenloader</text>
+      <text x="380" y="272">3. Blue in Green (and White)</text>
+      <text x="380" y="296">4. All Dunes</text>
+      <text x="380" y="320">5. Fast Break Sketches</text>
+    </g>
+    <text x="380" y="352" font-size="11" letter-spacing="1.5" fill="#BA9653">THE GROOVE MUST FLOW</text>
+  </g>
+</svg>

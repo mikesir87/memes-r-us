@@ -21,3 +21,7 @@ When you're done, tear everything down by running:
 ```
 docker compose down
 ```
+
+## The theme
+
+The site is a mashup of **Dune**, the **Boston Celtics**, and **jazz**. Each page load shows one of three random memes, which live (as SVGs) in `app/static/memes/`. To add another, drop a new image in that folder and add an entry to the `MEMES` list in `app/app.py`.
