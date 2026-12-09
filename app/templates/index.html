@@ -1,17 +1,64 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
-    <title>Meme Viewer</title>
+    <meta charset="utf-8" />
+    <title>Memes R Us: Earth's Biggest Meme Selection</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}" />
   </head>
   <body>
-    <div>
-      <img src="{{ url_for('static', filename='logo.png') }}" alt="Memes R Us logo" id="logo" />
-    </div>
+    <div id="page">
+      <div id="header">
+        <img src="{{ url_for('static', filename='logo.png') }}" alt="Memes R Us logo" id="logo" />
+        <span id="tagline">Earth's Biggest Meme Selection<sup>&trade;</sup></span>
+      </div>
 
-    <div id="content">
-      <h1>{{ message }}</h1>
-      <img src="{{ meme_url }}" alt="Our random gif" />
+      <ul id="tabs">
+        <li class="tab active">Welcome</li>
+        <li class="tab">Memes</li>
+        <li class="tab">Gifs</li>
+        <li class="tab">Reaction Faces</li>
+        <li class="tab">Cats</li>
+        <li class="tab">Your Account</li>
+        <li class="tab">Cart</li>
+      </ul>
+      <div id="tab-bar"></div>
+
+      <div id="content">
+        <h1>{{ message }}</h1>
+        <p class="bold">
+          Our Pick of the Day <span class="new">NEW!</span>
+          &mdash; <a href="{{ url_for('index') }}">Show me another one!</a>
+        </p>
+
+        <div id="product">
+          <img src="{{ meme_url }}" alt="{{ meme.alt }}" id="meme" />
+          <div id="details">
+            <h2><a href="{{ url_for('index') }}">{{ meme.title }}</a></h2>
+            <p class="stars" aria-label="{{ meme.stars }} out of 5 stars">
+              {{ '★' * meme.stars }}{{ '☆' * (5 - meme.stars) }}
+              <span class="reviews">({{ "{:,}".format(meme.reviews) }} customer reviews)</span>
+            </p>
+            <p>List Price: <s>$19.99</s></p>
+            <p>Our Price: <span class="price">{{ meme.price }}</span></p>
+            <p class="ship">&#10003; Eligible for <b>FREE Super Saver Shipping</b></p>
+            <p class="ship">Availability: <b>Instantly viewable.</b> Ships from our servers.</p>
+            <button type="button" id="cart-button">Add to Shopping Cart</button>
+          </div>
+        </div>
+
+        <hr />
+        <p class="small">
+          Customers who viewed this meme also viewed:
+          <a href="{{ url_for('index') }}">Another Meme</a>,
+          <a href="{{ url_for('index') }}">A Different Meme</a>, and
+          <a href="{{ url_for('index') }}">Yet Another Meme</a>.
+        </p>
+      </div>
+
+      <div id="footer">
+        <p>Best viewed in Netscape Navigator 4.0 at 800&times;600.</p>
+        <p>&copy; 1999 Memes R Us, Inc. or its affiliates. All rights reserved.</p>
+      </div>
     </div>
   </body>
 </html>

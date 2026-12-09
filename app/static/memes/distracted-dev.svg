@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Meme: a developer ignores the passing build and stares at a shiny new framework">
+  <rect width="400" height="300" fill="#cfe8ff"/>
+  <rect y="230" width="400" height="70" fill="#8fbf6a"/>
+  <rect width="400" height="46" fill="#000"/>
+  <text x="200" y="31" font-family="Impact, 'Arial Black', sans-serif" font-size="26" fill="#fff" text-anchor="middle" stroke="#000" stroke-width="1">ME: "I'LL JUST FIX ONE BUG"</text>
+  <!-- boyfriend -->
+  <circle cx="200" cy="120" r="24" fill="#f1c27d" stroke="#000" stroke-width="2"/>
+  <rect x="170" y="144" width="60" height="86" rx="10" fill="#3b5998" stroke="#000" stroke-width="2"/>
+  <!-- girlfriend (passing build) -->
+  <circle cx="90" cy="125" r="22" fill="#e0ac69" stroke="#000" stroke-width="2"/>
+  <rect x="62" y="147" width="56" height="83" rx="10" fill="#2e8b57" stroke="#000" stroke-width="2"/>
+  <text x="90" y="200" font-family="Arial" font-size="11" font-weight="bold" fill="#fff" text-anchor="middle">BUILD</text>
+  <text x="90" y="213" font-family="Arial" font-size="11" font-weight="bold" fill="#fff" text-anchor="middle">PASSING</text>
+  <!-- other woman (shiny framework) -->
+  <circle cx="315" cy="125" r="22" fill="#c68642" stroke="#000" stroke-width="2"/>
+  <rect x="287" y="147" width="56" height="83" rx="10" fill="#d62d20" stroke="#000" stroke-width="2"/>
+  <text x="315" y="200" font-family="Arial" font-size="11" font-weight="bold" fill="#fff" text-anchor="middle">NEW JS</text>
+  <text x="315" y="213" font-family="Arial" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">FRAMEWORK</text>
+  <g fill="#ffd700" stroke="#000" stroke-width="1"><polygon points="315,78 319,92 333,96 319,100 315,114 311,100 297,96 311,92"/><polygon points="342,88 344,95 351,97 344,99 342,106 340,99 333,97 340,95" transform="translate(4 -6)"/></g>
+  <rect y="254" width="400" height="46" fill="#000"/>
+  <text x="200" y="285" font-family="Impact, 'Arial Black', sans-serif" font-size="26" fill="#fff" text-anchor="middle">REWRITES EVERYTHING IN IT</text>
+</svg>

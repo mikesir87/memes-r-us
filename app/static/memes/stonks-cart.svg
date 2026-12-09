@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Meme: a smug figure in front of a rising chart that says cart total">
+  <rect width="400" height="300" fill="#0b1d3a"/>
+  <g stroke="#1f3b66" stroke-width="1"><path d="M0 80H400M0 120H400M0 160H400M0 200H400M0 240H400M60 50V260M140 50V260M220 50V260M300 50V260"/></g>
+  <polyline points="20,235 80,205 130,215 190,160 250,170 320,100 380,70" fill="none" stroke="#2ee66b" stroke-width="6" stroke-linejoin="round"/>
+  <polygon points="380,55 392,85 366,80" fill="#2ee66b"/>
+  <rect width="400" height="46" fill="#000"/>
+  <text x="200" y="32" font-family="Impact, 'Arial Black', sans-serif" font-size="26" fill="#fff" text-anchor="middle">ONLY WENT IN FOR ONE ITEM</text>
+  <!-- smug head -->
+  <ellipse cx="95" cy="150" rx="34" ry="40" fill="#ddd" stroke="#000" stroke-width="2"/>
+  <rect x="50" y="116" width="90" height="14" rx="3" fill="#2a5db0" stroke="#000" stroke-width="2"/>
+  <circle cx="82" cy="148" r="3" fill="#000"/><circle cx="108" cy="148" r="3" fill="#000"/>
+  <path d="M80 170 q15 10 30 -2" fill="none" stroke="#000" stroke-width="3"/>
+  <rect x="62" y="188" width="66" height="70" rx="8" fill="#2a5db0" stroke="#000" stroke-width="2"/>
+  <!-- cart -->
+  <g transform="translate(250 190)">
+    <path d="M0 0 H14 L26 38 H80 L92 8 H20" fill="#ff9900" stroke="#000" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="36" cy="52" r="6" fill="#000"/><circle cx="70" cy="52" r="6" fill="#000"/>
+  </g>
+  <rect x="196" y="156" width="200" height="30" rx="4" fill="#0b1d3a" stroke="#2ee66b" stroke-width="2"/>
+  <text x="296" y="178" font-family="Impact, 'Arial Black', sans-serif" font-size="22" fill="#2ee66b" text-anchor="middle">CART: 47 ITEMS</text>
+  <rect y="256" width="400" height="44" fill="#000"/>
+  <text x="200" y="288" font-family="Impact, 'Arial Black', sans-serif" font-size="26" fill="#fff" text-anchor="middle">CHECKOUT STONKS</text>
+</svg>
