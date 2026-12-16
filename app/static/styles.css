@@ -1,52 +1,160 @@
-@import url('https://fonts.googleapis.com/css2?family=Open+Sans&display=swap');
-   
-body {
-  background-color: #f3f3f3;
-  font-family: 'Open Sans', sans-serif;
-  text-align: center;
+/*
+ * Theme based on the Docker design system tokens (docker.com).
+ * Docker's brand typefaces (GT Planar, GT Standard, GT Mono) are licensed, so
+ * they aren't bundled here. They're listed first so they're used if installed,
+ * with system fonts as the fallback.
+ */
+:root {
+  --ether: #101010;       /* near-black: text */
+  --zero: #FFFDFA;        /* warm off-white: page background */
+  --canvas: #F5F2EE;      /* secondary light surface */
+  --blue: #475BFF;        /* brand "Base": primary action */
+  --blue-hover: #3649E7;
+  --blue-active: #2335C8;
+  --orange: #FF6A3D;      /* brand "Launch": accent dots */
+  --body: #45474E;        /* paragraph text */
+  --muted: #6C6E76;       /* eyebrows, captions */
+  --line: rgba(16, 16, 16, 0.18);
+  --grid: rgba(16, 16, 16, 0.05);
+
+  --font-display: 'GT Planar', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-body: 'GT Standard', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'GT Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
-#logo {
-  height: 50px;
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 1.5em 1em 3em;
+  text-align: center;
+  color: var(--body);
+  font-family: var(--font-body);
+  background-color: var(--zero);
+  /* faint background grid, as on docker.com */
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+::selection {
+  background: var(--blue);
+  color: var(--zero);
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6em;
+}
+
+#wordmark {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  color: var(--ether);
+}
+
+#wordmark .r {
+  color: var(--blue);
+  margin: 0 0.04em;
+}
+
+/* Mono "eyebrow" label with an orange dot */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6em;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.eyebrow::before {
+  content: "";
+  width: 0.5em;
+  height: 0.5em;
+  border-radius: 50%;
+  background: var(--orange);
 }
 
 #content {
   display: inline-block;
-  border: 1px solid #ddd;
-  box-shadow: 0 0 1em #ccc;
-  padding: 1em;
+  max-width: 100%;
   margin-top: 2em;
-	background-color: #f3f3f3;
+  padding: 1.5em;
+  background-color: var(--canvas);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  /* hard offset shadow, as on docker.com cards */
+  box-shadow: 6px 6px 0 var(--ether);
 }
 
-#edition {
-  margin-top: 0.5em;
-  font-weight: bold;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: #1d63ed;
+h1 {
+  margin: 0 0 0.8em;
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  color: var(--ether);
 }
 
 #meme {
+  display: block;
+  margin: 0 auto;
   max-width: 100%;
   max-height: 60vh;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: var(--zero);
+}
+
+/* The SVG memes have no intrinsic size, so give them one */
+#meme[src$=".svg"] {
+  width: 480px;
 }
 
 #caption {
+  margin: 1em 0 1.4em;
+  color: var(--muted);
   font-style: italic;
-  color: #555;
 }
 
 #another {
   display: inline-block;
-  padding: 0.5em 1.2em;
-  border-radius: 2em;
-  background-color: #1d63ed;
-  color: white;
+  padding: 0.75em 1.5em;
+  border-radius: 3px;
+  background-color: var(--blue);
+  color: #fff;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
   text-decoration: none;
-  font-weight: bold;
+  box-shadow: 3px 3px 0 var(--ether);
+  transition: background-color 0.15s ease-out, transform 0.15s ease-out, box-shadow 0.15s ease-out;
 }
 
 #another:hover {
-  background-color: #1551c0;
+  background-color: var(--blue-hover);
+}
+
+#another:active {
+  background-color: var(--blue-active);
+  transform: translate(3px, 3px);
+  box-shadow: none;
+}
+
+#another:focus-visible {
+  outline: 3px solid var(--orange);
+  outline-offset: 3px;
 }

@@ -1,12 +1,19 @@
 import random
-from flask import Flask, render_template, request
+from flask import Flask, render_template, url_for
 
 app = Flask(__name__)
 
-# Memes pulled from giphy.com. Each entry is the Giphy media ID plus a caption.
-# To add one, find a gif on giphy.com, copy the ID from its URL
-# (https://giphy.com/gifs/...-<ID>) and add a line here.
+# Each entry is a caption plus either:
+#   "file": a meme in app/static/memes/ (the Docker-branded SVG memes), or
+#   "id":   the Giphy media ID of a gif on giphy.com. To add one, find a gif,
+#           copy the ID from its URL (https://giphy.com/gifs/...-<ID>) and
+#           add a line here.
 MEMES = [
+    {"file": "latest-tag.svg", "caption": "Pinning tags is for the weak"},
+    {"file": "works-on-my-machine.svg", "caption": "Then we'll ship your machine"},
+    {"file": "image-size.svg", "caption": "Multi-stage builds: chef's kiss"},
+    {"file": "prune.svg", "caption": "Captain, where's the data?"},
+    {"file": "crashloop.svg", "caption": "restarts: 4,812. This is fine."},
     {"id": "9t9WIiEDUWxiYRWDBz", "caption": "The sentence that launched a thousand Dockerfiles"},
     {"id": "oQOCvpEdSWdORgY7wi", "caption": "The problem containers were invented to solve"},
     {"id": "cUMNWzWZ5n75LvcCIe", "caption": "Containers, as the Captains see them"},
@@ -31,8 +38,10 @@ GREETINGS = [
 ]
 
 
-def giphy_url(meme_id):
-    return f"https://media.giphy.com/media/{meme_id}/giphy.gif"
+def meme_url(meme):
+    if "file" in meme:
+        return url_for("static", filename=f"memes/{meme['file']}")
+    return f"https://media.giphy.com/media/{meme['id']}/giphy.gif"
 
 
 # This function will be run whenever requests to "/" are made by the browser.
@@ -44,7 +53,7 @@ def index():
         "index.html",
         message=random.choice(GREETINGS),
         caption=meme["caption"],
-        meme_url=giphy_url(meme["id"]),
+        meme_url=meme_url(meme),
     )
 
 
