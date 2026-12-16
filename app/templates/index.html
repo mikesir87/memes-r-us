@@ -1,17 +1,20 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <title>Meme Viewer</title>
+    <title>Memes R Us | Docker Captains Edition</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}" />
   </head>
   <body>
     <div>
       <img src="{{ url_for('static', filename='logo.png') }}" alt="Memes R Us logo" id="logo" />
+      <div id="edition">Docker Captains Edition</div>
     </div>
 
     <div id="content">
       <h1>{{ message }}</h1>
-      <img src="{{ meme_url }}" alt="Our random gif" />
+      <img src="{{ meme_url }}" alt="{{ caption }}" id="meme" />
+      <p id="caption">{{ caption }}</p>
+      <a href="{{ url_for('index') }}" id="another">Another one! 🎲</a>
     </div>
   </body>
 </html>
