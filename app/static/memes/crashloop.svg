@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Meme: a dog sits calmly in a room on fire while a pod status reads CrashLoopBackOff. This is fine.">
+  <rect width="400" height="300" fill="#FFCEA5"/>
+  <rect y="215" width="400" height="85" fill="#5C0909"/>
+  <g fill="#FF3D40"><path d="M0 215 Q20 130 40 215 Q60 100 85 215 Q105 150 125 215 Q150 90 175 215 Q200 140 225 215 Q250 80 280 215 Q305 145 330 215 Q355 105 380 215 L400 215 Z"/></g>
+  <g fill="#FF6A3D"><path d="M10 215 Q25 170 40 215 Q60 150 78 215 Q100 180 118 215 Q150 140 168 215 Q200 175 220 215 Q250 140 272 215 Q305 180 322 215 Q355 160 372 215 Z"/></g>
+  <!-- terminal on the wall -->
+  <rect x="268" y="62" width="118" height="62" rx="5" fill="#101010" stroke="#101010" stroke-width="2"/>
+  <text x="276" y="80" font-family="'DM Mono', monospace" font-size="9" fill="#FFFDFA">NAME      STATUS</text>
+  <text x="276" y="96" font-family="'DM Mono', monospace" font-size="9" fill="#FF3D40">api-7f9c</text>
+  <text x="276" y="109" font-family="'DM Mono', monospace" font-size="9" fill="#FF3D40" textLength="100" lengthAdjust="spacingAndGlyphs">CrashLoopBackOff</text>
+  <text x="276" y="121" font-family="'DM Mono', monospace" font-size="9" fill="#FFCEA5">restarts: 4,812</text>
+  <!-- table + mug -->
+  <rect x="100" y="205" width="170" height="14" fill="#5b3a1e" stroke="#000" stroke-width="2"/>
+  <rect x="120" y="219" width="12" height="40" fill="#5b3a1e"/><rect x="238" y="219" width="12" height="40" fill="#5b3a1e"/>
+  <rect x="215" y="180" width="30" height="25" fill="#6172FF" stroke="#000" stroke-width="2"/>
+  <path d="M245 188 q14 0 0 12" fill="none" stroke="#000" stroke-width="3"/>
+  <!-- dog -->
+  <ellipse cx="155" cy="170" rx="30" ry="34" fill="#e0b27a" stroke="#000" stroke-width="2"/>
+  <circle cx="155" cy="125" r="24" fill="#e0b27a" stroke="#000" stroke-width="2"/>
+  <path d="M133 112 q-14 20 -2 38" fill="#8b5a2b" stroke="#000" stroke-width="2"/>
+  <path d="M177 112 q14 20 2 38" fill="#8b5a2b" stroke="#000" stroke-width="2"/>
+  <circle cx="147" cy="122" r="3" fill="#000"/><circle cx="164" cy="122" r="3" fill="#000"/>
+  <ellipse cx="155" cy="133" rx="6" ry="4" fill="#000"/>
+  <path d="M145 142 q10 8 20 0" fill="none" stroke="#000" stroke-width="2"/>
+  <rect width="400" height="46" fill="#101010"/>
+  <text x="200" y="33" font-family="Impact, 'Arial Black', sans-serif" font-size="26" fill="#fff" text-anchor="middle">RESTART COUNT: 4,812</text>
+  <rect y="258" width="400" height="42" fill="#101010"/>
+  <text x="200" y="288" font-family="Impact, 'Arial Black', sans-serif" font-size="26" fill="#fff" text-anchor="middle">"THIS IS FINE."</text>
+</svg>

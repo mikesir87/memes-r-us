@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Meme: two panels. A giant bloated image of 4.2 gigabytes is rejected, a tiny multi-stage build of 38 megabytes is approved.">
+  <rect width="400" height="300" fill="#F5F2EE"/>
+  <rect x="0" y="46" width="400" height="104" fill="#FFFDFA"/>
+  <rect x="0" y="150" width="400" height="104" fill="#D1E4FF"/>
+  <path d="M0 150H400" stroke="#101010" stroke-width="3"/>
+  <path d="M170 46V254" stroke="#101010" stroke-width="3"/>
+  <!-- top: reject -->
+  <g transform="translate(20 62)">
+    <circle cx="56" cy="36" r="30" fill="#FF3D40" stroke="#101010" stroke-width="3"/>
+    <path d="M40 20 L72 52 M72 20 L40 52" stroke="#FFFDFA" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <rect x="195" y="62" width="180" height="76" rx="6" fill="#FF6A3D" stroke="#101010" stroke-width="3"/>
+  <text x="285" y="92" font-family="Impact, 'Arial Black', sans-serif" font-size="26" fill="#101010" text-anchor="middle">4.2 GB</text>
+  <text x="285" y="114" font-family="'DM Mono', monospace" font-size="11" fill="#101010" text-anchor="middle">FROM ubuntu + every</text>
+  <text x="285" y="128" font-family="'DM Mono', monospace" font-size="11" fill="#101010" text-anchor="middle">compiler ever made</text>
+  <!-- bottom: approve -->
+  <g transform="translate(20 166)">
+    <circle cx="56" cy="36" r="30" fill="#00E476" stroke="#101010" stroke-width="3"/>
+    <path d="M40 38 L52 50 L74 24" fill="none" stroke="#101010" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <rect x="245" y="184" width="80" height="40" rx="5" fill="#6172FF" stroke="#101010" stroke-width="3"/>
+  <text x="285" y="210" font-family="Impact, 'Arial Black', sans-serif" font-size="20" fill="#FFFDFA" text-anchor="middle">38 MB</text>
+  <text x="285" y="240" font-family="'DM Mono', monospace" font-size="11" fill="#101010" text-anchor="middle">multi-stage + distroless</text>
+  <rect width="400" height="46" fill="#101010"/>
+  <text x="200" y="33" font-family="Impact, 'Arial Black', sans-serif" font-size="26" fill="#fff" text-anchor="middle">PUSHING TO THE REGISTRY</text>
+  <rect y="254" width="400" height="46" fill="#101010"/>
+  <text x="200" y="286" font-family="Impact, 'Arial Black', sans-serif" font-size="18" fill="#fff" text-anchor="middle">MULTI-STAGE BUILDS: CHEF'S KISS</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Meme: a shocked sea captain in a captain's hat stares at empty storage volumes after running docker system prune with the volumes flag.">
+  <rect width="400" height="300" fill="#101010"/>
+  <rect y="200" width="400" height="100" fill="#3345D6"/>
+  <path d="M0 200 q25 -14 50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 t50 0 V215 H0 Z" fill="#6172FF"/>
+  <!-- captain -->
+  <ellipse cx="110" cy="168" rx="46" ry="56" fill="#101010" stroke="#6172FF" stroke-width="3"/>
+  <rect x="84" y="180" width="52" height="60" fill="#F5F2EE" stroke="#101010" stroke-width="2"/>
+  <circle cx="110" cy="132" r="30" fill="#f1c27d" stroke="#000" stroke-width="2"/>
+  <!-- beard -->
+  <path d="M82 138 q28 52 56 0 q-28 18 -56 0Z" fill="#F5F2EE" stroke="#000" stroke-width="2"/>
+  <!-- hat -->
+  <path d="M76 112 q34 -22 68 0 l-6 -26 q-28 -14 -56 0Z" fill="#F5F2EE" stroke="#000" stroke-width="2"/>
+  <rect x="74" y="108" width="72" height="9" rx="3" fill="#6172FF" stroke="#000" stroke-width="2"/>
+  <circle cx="110" cy="96" r="5" fill="#FFCEA5" stroke="#000" stroke-width="1.5"/>
+  <!-- shocked face -->
+  <circle cx="99" cy="130" r="5" fill="#fff" stroke="#000" stroke-width="1.5"/><circle cx="121" cy="130" r="5" fill="#fff" stroke="#000" stroke-width="1.5"/>
+  <circle cx="99" cy="131" r="1.8" fill="#000"/><circle cx="121" cy="131" r="1.8" fill="#000"/>
+  <ellipse cx="110" cy="146" rx="6" ry="8" fill="#5C0909" stroke="#000" stroke-width="1.5"/>
+  <!-- empty volumes -->
+  <g stroke="#FFFDFA" stroke-width="3" stroke-dasharray="6 5" fill="none">
+    <path d="M205 120 v44 a28 9 0 0 0 56 0 v-44"/><ellipse cx="233" cy="120" rx="28" ry="9"/>
+    <path d="M296 120 v44 a28 9 0 0 0 56 0 v-44"/><ellipse cx="324" cy="120" rx="28" ry="9"/>
+  </g>
+  <text x="233" y="150" font-family="'DM Mono', monospace" font-size="10" fill="#FFCEA5" text-anchor="middle">db-data</text>
+  <text x="324" y="150" font-family="'DM Mono', monospace" font-size="10" fill="#FFCEA5" text-anchor="middle">uploads</text>
+  <text x="278" y="190" font-family="'DM Mono', monospace" font-size="22" fill="#FF3D40" font-weight="bold" text-anchor="middle">?</text>
+  <rect x="174" y="68" width="212" height="24" rx="4" fill="#1D1D1D" stroke="#00E476" stroke-width="2"/>
+  <text x="280" y="85" font-family="'DM Mono', monospace" font-size="9" fill="#00E476" text-anchor="middle" textLength="196" lengthAdjust="spacingAndGlyphs">$ docker system prune -a --volumes</text>
+  <rect width="400" height="46" fill="#000"/>
+  <text x="200" y="33" font-family="Impact, 'Arial Black', sans-serif" font-size="18" fill="#fff" text-anchor="middle">"JUST FREED UP SOME DISK SPACE"</text>
+  <rect y="254" width="400" height="46" fill="#000"/>
+  <text x="200" y="286" font-family="Impact, 'Arial Black', sans-serif" font-size="26" fill="#fff" text-anchor="middle">CAPTAIN, WHERE'S THE DATA?</text>
+</svg>

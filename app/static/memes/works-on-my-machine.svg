@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Meme: a laptop sealed inside a shipping container. Works on my machine, then we'll ship your machine.">
+  <rect width="400" height="300" fill="#D1E4FF"/>
+  <rect y="228" width="400" height="72" fill="#3345D6"/>
+  <!-- shipping container -->
+  <rect x="70" y="95" width="260" height="133" fill="#6172FF" stroke="#101010" stroke-width="3"/>
+  <g stroke="#3345D6" stroke-width="5"><path d="M100 99V224M130 99V224M160 99V224M190 99V224M220 99V224M250 99V224M280 99V224M310 99V224"/></g>
+  <rect x="70" y="95" width="260" height="133" fill="none" stroke="#101010" stroke-width="3"/>
+  <!-- laptop on a screen window -->
+  <rect x="140" y="125" width="120" height="78" rx="6" fill="#FFFDFA" stroke="#101010" stroke-width="3"/>
+  <rect x="150" y="135" width="100" height="52" fill="#101010"/>
+  <text x="200" y="157" font-family="'DM Mono', monospace" font-size="11" fill="#00E476" text-anchor="middle">$ npm start</text>
+  <text x="200" y="175" font-family="'DM Mono', monospace" font-size="11" fill="#00E476" text-anchor="middle">listening :3000 ✓</text>
+  <rect x="130" y="203" width="140" height="8" rx="3" fill="#FFFDFA" stroke="#101010" stroke-width="3"/>
+  <!-- sticker -->
+  <rect x="255" y="64" width="86" height="26" rx="5" fill="#FF6A3D" stroke="#101010" stroke-width="2" transform="rotate(6 298 77)"/>
+  <text x="298" y="82" font-family="Arial" font-size="12" font-weight="bold" fill="#101010" text-anchor="middle" transform="rotate(6 298 77)">SHIPPED ✓</text>
+  <rect width="400" height="46" fill="#101010"/>
+  <text x="200" y="33" font-family="Impact, 'Arial Black', sans-serif" font-size="26" fill="#fff" text-anchor="middle">"WORKS ON MY MACHINE"</text>
+  <rect y="254" width="400" height="46" fill="#101010"/>
+  <text x="200" y="286" font-family="Impact, 'Arial Black', sans-serif" font-size="20" fill="#fff" text-anchor="middle">THEN WE'LL SHIP YOUR MACHINE</text>
+</svg>

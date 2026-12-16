@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Meme: a Dockerfile reading FROM node:latest with a lit bomb fuse. Pinning versions is for the weak. Production at 3 AM: surprise.">
+  <rect width="400" height="300" fill="#101010"/>
+  <g stroke="#1D1D1D" stroke-width="1"><path d="M0 80H400M0 120H400M0 160H400M0 200H400M0 240H400M60 50V260M140 50V260M220 50V260M300 50V260"/></g>
+  <!-- dockerfile card -->
+  <rect x="40" y="76" width="230" height="150" rx="8" fill="#1D1D1D" stroke="#6172FF" stroke-width="3"/>
+  <rect x="40" y="76" width="230" height="24" rx="8" fill="#6172FF"/>
+  <text x="54" y="93" font-family="'DM Mono', monospace" font-size="12" fill="#FFFDFA">Dockerfile</text>
+  <text x="56" y="130" font-family="'DM Mono', monospace" font-size="15" fill="#8592FF">FROM</text>
+  <text x="108" y="130" font-family="'DM Mono', monospace" font-size="15" fill="#FF3D40" font-weight="bold">node:latest</text>
+  <text x="56" y="156" font-family="'DM Mono', monospace" font-size="15" fill="#FFFDFA">COPY . .</text>
+  <text x="56" y="182" font-family="'DM Mono', monospace" font-size="15" fill="#FFFDFA">RUN npm install</text>
+  <text x="56" y="208" font-family="'DM Mono', monospace" font-size="15" fill="#FFFDFA">CMD ["npm","start"]</text>
+  <!-- bomb -->
+  <circle cx="324" cy="178" r="42" fill="#FFFDFA" stroke="#FFFDFA" stroke-width="3"/>
+  <circle cx="324" cy="178" r="38" fill="#101010" stroke="#6172FF" stroke-width="3"/>
+  <rect x="314" y="128" width="20" height="14" fill="#6172FF"/>
+  <path d="M324 128 q4 -22 20 -26" fill="none" stroke="#DDD4C9" stroke-width="3"/>
+  <g transform="translate(346 98)"><polygon points="0,-12 3,-3 12,0 3,3 0,12 -3,3 -12,0 -3,-3" fill="#FF6A3D"/><polygon points="0,-6 1.5,-1.5 6,0 1.5,1.5 0,6 -1.5,1.5 -6,0 -1.5,-1.5" fill="#FFCEA5"/></g>
+  <text x="324" y="185" font-family="'DM Mono', monospace" font-size="17" font-weight="bold" fill="#FF3D40" text-anchor="middle">:latest</text>
+  <rect width="400" height="46" fill="#000"/>
+  <text x="200" y="33" font-family="Impact, 'Arial Black', sans-serif" font-size="20" fill="#fff" text-anchor="middle">PINNING TAGS IS FOR THE WEAK</text>
+  <rect y="254" width="400" height="46" fill="#000"/>
+  <text x="200" y="286" font-family="Impact, 'Arial Black', sans-serif" font-size="26" fill="#fff" text-anchor="middle">PROD AT 3 AM: SURPRISE</text>
+</svg>
