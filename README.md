@@ -8,10 +8,10 @@ This repo can be leveraged in one of two ways, either directly using Compose or 
 
 ### Compose
 
-If you wish to use Compose, clone the repo locally and run the following command to spin everything up:
+If you wish to use Compose, clone the repo locally and run the following command to spin everything up and run with Watch mode enabled:
 
 ```
-docker compose up -d
+docker compose up --watch
 ```
 
 This will pull and build the required container images and start the application stack. Once it's all done, you can open the app at [http://localhost:8000](http://localhost:8000).
